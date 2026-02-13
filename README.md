@@ -74,5 +74,3 @@ Notes
 - Seeders and factories provide sample listings and users for exploration.
 - Use Laragon's virtual host if you prefer a custom local domain.
 
-Want changes?
-- I can add screenshots, a demo GIF, or a GitHub Actions CI workflow next.
